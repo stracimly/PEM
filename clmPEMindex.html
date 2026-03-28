@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Proper Essential Matter</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      text-align: center;
+    }
+
+    header {
+      background: #ffffff;
+      color: #333;
+      padding: 20px;
+    }
+
+    header img {
+      width: 200px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: #555;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 10px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      max-width: 800px;
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+
+   .gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 30%;
+  max-width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.about-img {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.contact-img {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+.contact-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-gallery img {
+  width: 30%;
+  max-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.contact-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* FORM STYLING */
+form input, form select, form textarea {
+  width: 80%;
+  max-width: 500px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form select {
+  background: white;
+}
+
+form button {
+  padding: 12px 20px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #555;
+}
+
+form label {
+  font-weight: bold;
+}
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="CLM.Filipino-inspired global advocacy logo.png" alt="Logo">
+  <h1>Proper Essential Matter</h1>
+  <p>Global Advocacy</p>
+</header>
+
+<nav>
+  <a onclick="showSection('home')">Home</a>
+  <a onclick="showSection('about')">About</a>
+  <a onclick="showSection('contact')">Contact</a>
+</nav>
+
+<div class="container">
+
+  <!-- HOME -->
+  <div id="home" class="card active">
+    <h2>Introduction</h2>
+
+    <p>
+      Ang tunay na lakas ng isang Pilipino ay nagmumula sa puso at isipan na sabay na kumikilos para sa kabutihang panlahat. 
+      Sa bawat hamon ng panahon, ang Pilipino ay may kakayahang magtulungan, magkaisa, at magtaguyod ng mga adhikaing 
+      magdadala ng pangmatagalang pagbabago.
+    </p>
+
+    <p>
+      Sa pamamagitan ng pagbibigayan, pagkakaisa, at malasakit, ang bawat ideya ay nagiging hakbang tungo sa kaunlaran. 
+      Ang bawat Pilipino ay isang mahalagang kasangkapan sa paghubog ng mas maayos at balanseng sambayanan.
+    </p>
+
+    <!-- IMAGES -->
+    <div class="gallery">
+      <img src="poster_final_1.png" alt="Poster 1"> 
+
+      <img src="poster_final_2.png" alt="Poster 2"> 
+
+      <img src="poster_final_3.png" alt="Poster 3"> 
+
+    </div>
+
+  </div>
+
+  <!-- ABOUT -->
+  <div id="about" class="card">
+    <h2>About</h2>
+
+    <p>
+      Ang platapormang ito ay bukas para sa lahat ng Pilipino na nagnanais magbahagi ng kanilang pananaw, ideya, at adbokasiya.
+    </p>
+
+    <p>
+      Maaaring magbigay ng insights tungkol sa mga problema sa lipunan at magmungkahi ng mga solusyon sa pamamagitan ng 
+      maayos at responsableng pag-post.
+    </p>
+
+    <p>
+      Layunin nito na pagsamahin ang boses ng bawat isa upang makabuo ng konkretong aksyon para sa pag-unlad.
+    </p>
+
+  <!-- IMAGE -->
+  <img src="4,5,6.png" alt="About Image" class="about-img">
+
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact" class="card">
+    <h2>Contact</h2>
+
+    <p>Para sa mas mabilis na komunikasyon:</p>
+
+    <p><strong>📞 09265632009</strong></p>
+
+    <p>
+      Maaari ring mag-comment sa page ng <strong>Proper Essential Matter FACEBOOK PAGE</strong> upang makibahagi sa diskusyon.
+    </p>
+
+    <p>
+      Inaanyayahan din ang lahat na gumawa ng poster bilang tugon sa mga isyung panlipunan.
+    </p>
+
+ <!-- 3 IMAGES -->
+  <div class="contact-gallery">
+    <img src="7.png" alt="Contact Image 1">
+    <img src="8.png" alt="Contact Image 2">
+    <img src="9.png" alt="Contact Image 3">
+  </div>
+
+  <!-- TEXT -->
+  <p>Para sa mas mabilis na komunikasyon:</p>
+  <p><strong>📞 09265632009</strong></p>
+  <p>
+    Maaari ring mag-comment sa page ng <strong>Proper Essential Matter</strong> upang makibahagi sa diskusyon.
+  </p>
+  <p>
+    Inaanyayahan din ang lahat na gumawa ng poster bilang tugon sa mga isyung panlipunan.
+  </p>
+
+  <!-- LONG FORM -->
+  <h3>Magbigay ng Iyong Insight o Feedback</h3>
+
+  <form>
+    <input type="text" placeholder="Iyong Pangalan" required><br><br>
+    <input type="email" placeholder="Iyong Email" required><br><br>
+
+    <label for="category">Pumili ng Kategorya:</label><br>
+    <select id="category" name="category" required>
+      <option value="">--Pumili--</option>
+      <option value="problem">Problemang Panlipunan</option>
+      <option value="idea">Idea / Solusyon</option>
+      <option value="advocacy">Adbokasiya</option>
+      <option value="suggestion">Mungkahi</option>
+    </select><br><br>
+
+    <textarea placeholder="Ilagay ang iyong insight o detalye..." rows="6" required></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</div>
+
+<script>
+  function showSection(sectionId) {
+    const sections = document.querySelectorAll('.card');
+    sections.forEach(section => section.classList.remove('active'));
+
+    document.getElementById(sectionId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
